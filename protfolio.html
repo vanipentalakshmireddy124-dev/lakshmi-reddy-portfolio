@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Lakshmi Reddy - Web Developer Portfolio">
+    <title>Lakshmi Reddy | Web Developer</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Outfit:wght@600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="protfolio.css">
+</head>
+<body>
+    <header class="nav-wrap">
+        <nav class="navbar" aria-label="Main navigation">
+            <a class="brand" href="#home" aria-label="Go to home">
+                <span>LR</span>
+            </a>
+            <button class="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false">
+                <span></span><span></span><span></span>
+            </button>
+            <ul class="nav-links">
+                <li><a class="active" href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero" id="home">
+            <div class="hero-copy">
+                <p class="eyebrow"><span></span> Available for work</p>
+                <h1>Hi, I'm <strong>Lakshmi Reddy</strong></h1>
+                <h2>Web Developer</h2>
+                <p class="intro">I create clean, responsive and user-friendly websites using HTML, CSS and modern web technologies.</p>
+                <div class="hero-actions">
+                    <a class="button button-primary" href="#projects">View my work <span aria-hidden="true">↗</span></a>
+                    <a class="button button-secondary" href="#contact">Let's talk</a>
+                </div>
+                <div class="social-row" aria-label="Social links">
+                    <a href="https://www.linkedin.com/in/v-lakshmi-reddy" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">Linkdin</a>
+                    <a href="https://github.com/vanipentalakshmireddy124-dev" target="_blank" rel="noopener noreferrer" aria-label="GitHub">Github</a>
+                    <a href="#" aria-label="Email">@</a>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="portrait-ring">
+                    <div class="portrait">
+                        <img src="img.jpeg" alt="Lakshmi Reddy">
+                    </div>
+                </div>
+                <div class="orbit orbit-one"></div>
+                <div class="orbit orbit-two"></div>
+                <span class="dot dot-one"></span>
+                <span class="dot dot-two"></span>
+            </div>
+        </section>
+
+        <section class="section" id="about">
+            <div class="section-heading">
+                <p>Get to know me</p>
+                <h2>About <span>Me</span></h2>
+            </div>
+            <div class="about-grid">
+                <div class="about-card">
+                    <h3>Building ideas into digital experiences.</h3>
+                    <p>I am an enthusiastic web developer who enjoys turning ideas into accessible, responsive and visually engaging websites. I focus on writing clear code and creating interfaces that feel simple to use.</p>
+                </div>
+                <div class="stats">
+                    <article><strong>01+</strong><span>Years of learning</span></article>
+                    <article><strong>10+</strong><span>Projects completed</span></article>
+                    <article><strong>100%</strong><span>Commitment</span></article>
+                </div>
+            </div>
+        </section>
+
+        <section class="section" id="skills">
+            <div class="section-heading">
+                <p>What I work with</p>
+                <h2>My <span>Skills</span></h2>
+            </div>
+            <div class="skill-grid">
+                <article><span class="skill-number">01</span><h3>HTML5</h3><p>Semantic and accessible page structure.</p></article>
+                <article><span class="skill-number">02</span><h3>CSS3</h3><p>Responsive layouts and modern animations.</p></article>
+                <article><span class="skill-number">03</span><h3>JavaScript</h3><p>Interactive and dynamic web experiences.</p></article>
+                <article><span class="skill-number">04</span><h3>Responsive Design</h3><p>Optimized for every screen size.</p></article>
+            </div>
+        </section>
+
+        <section class="section" id="projects">
+            <div class="section-heading">
+                <p>Selected work</p>
+                <h2>Featured <span>Projects</span></h2>
+            </div>
+            <div class="project-grid">
+                <article class="project-card">
+                    <div class="project-preview project-one"><span>Portfolio</span></div>
+                    <div class="project-info">
+                        <p>Personal Website</p>
+                        <h3>Modern Portfolio</h3>
+                        <a href="#" aria-label="View Modern Portfolio project">View project ↗</a>
+                    </div>
+                </article>
+                <article class="project-card">
+                    <div class="project-preview project-two"><span>Landing Page</span></div>
+                    <div class="project-info">
+                        <p>Web Design</p>
+                        <h3>Business Landing Page</h3>
+                        <a href="#" aria-label="View Business Landing Page project">View project ↗</a>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section class="contact" id="contact">
+            <p>Have a project in mind?</p>
+            <h2>Let's create something <span>great together.</span></h2>
+            <a class="button button-primary" href="mailto:lakshmi@example.com">Say hello <span aria-hidden="true">↗</span></a>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2026 Lakshmi Reddy. Built with HTML &amp; CSS.</p>
+    </footer>
+
+    <script>
+        const toggle = document.querySelector('.menu-toggle');
+        const links = document.querySelector('.nav-links');
+
+        toggle.addEventListener('click', () => {
+            const open = toggle.getAttribute('aria-expanded') === 'true';
+            toggle.setAttribute('aria-expanded', String(!open));
+            links.classList.toggle('open');
+        });
+
+        document.querySelectorAll('.nav-links a').forEach(link => {
+            link.addEventListener('click', () => {
+                toggle.setAttribute('aria-expanded', 'false');
+                links.classList.remove('open');
+            });
+        });
+    </script>
+</body>
+</html>
